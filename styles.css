@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+
+    background-color: black;
+    color: wheat;
+
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: italic;
+}
+
+p,
+a {
+    margin: 0;
+    font-size: 18px;
+}
+
+a {
+    text-decoration: none;
+}
+
+#header {
+    height: 100vh;
+    background-image: url("img/img-portada.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.portada-contenido {
+    position: relative;
+    top: 35%;
+    width: 100%;
+    text-align: center;
+}
+
+.eslogan {
+    font-family: "Tangerine", cursive;
+    font-size: 90px;
+    color: wheat;
+}
+
+
+.portada-contenido h1 {
+    font-size: 38px;
+    color: white;
+}
+
+.boton {
+    font-size: 28px;
+    display: inline-block;
+    background-color: none;
+    color: wheat;
+    border: 1px solid wheat;
+    border-radius: 15px;
+    padding: 7px 20px;
+    cursor: pointer;
+    transition:
+        color 0.25s,
+        transform 0.25s,
+        box-shadow 0.25s,
+        border-color 0.25s;
+}
+
+.boton:hover {
+    border-color: white;
+    color: white;
+    box-shadow: 0 0.8em 0.8em -0.4em;
+    font-size: 20px;
+}
+
+main {
+    text-align: center;
+
+}
+
+#descripcion {
+    margin: 3%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+#descripcion>div {
+    margin: 3%;
+}
+
+#descripcion div img {
+    width: 300px;
+    max-width: 90%;
+    border: solid black;
+}
+
+#descripcion div a {
+    margin-top: 20px;
+}
+
+#inventario {
+    background-color: black;
+    margin: 0 auto;
+    border: 5px solid white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+#inventario>div,
+#inventario article {
+    margin: 1%;
+}
+
+#inventario h2,
+#inventario h3 {
+    font-family: "Tangerine", cursive;
+    font-size: 28px;
+    color: wheat;
+}
+
+.producto img {
+    width: 300px;
+    height: 180px;
+    max-width: 100%;
+    border: solid wheat;
+}
+
+.producto p {
+    color: wheat;
+}
+
+
+
+/* Seccion Contactos */
+
+#contactos {
+    margin: 3% auto;
+    text-align: center;
+    background-color: wheat;
+    color: black;
+}
+
+.titulos-contacto{
+    font-family: "Tangerine", cursive;
+    font-size: 38px;
+    color: black;
+}
+
+.contactos-contenido{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+#contactos img{
+    width: 30px;
+    border: none;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+#contacto{
+    margin: 10%;
+}
+
+#contacto h3{
+    font-size: 38px;
+}
+
+/* footer */
+
+footer {
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+footer p {
+    margin: 3px;
+    color: white;
+    font-size: 15px;
+}
